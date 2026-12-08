@@ -3,6 +3,12 @@
 DualShock4 (PS4 controller) nodes for [Node-RED MCU Edition](https://github.com/phoddie/node-red-mcu).  
 Reads buttons, sticks and triggers, and controls the LED and rumble over Bluetooth Classic on an ESP32.
 
+## Demo
+
+[![mcu-dualshock4 node demo](https://img.youtube.com/vi/nutqAUByBz0/maxresdefault.jpg)](https://youtu.be/nutqAUByBz0)
+
+Blog article: [English](https://404background.com/en/programming/en-node-red-mcu-dualshock4/) | [日本語](https://404background.com/program/node-red-mcu-dualshock4/)
+
 ## Requirements
 
 - **Original ESP32 only** (ESP32-S2/S3/C3/C6/H2 have no Bluetooth Classic)
